@@ -1,0 +1,10 @@
+{
+  "name": "drakor-vault",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Interactive K-Drama & Korean Film archive with live AsianWiki auto-fill.",
+  "engines": {
+    "node": ">=18"
+  }
+}
